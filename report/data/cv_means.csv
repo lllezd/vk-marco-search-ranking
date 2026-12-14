@@ -1,0 +1,6 @@
+method,ndcg_at_10,trees,queries,split_seed,model_seed,source
+baseline_395,0.66231600654447831,395,14543,20261206,42,outputs/source_features_20261206_162539_509385/cv_report.json
+baseline_539,0.66274432569926245,539,14543,20261206,42,outputs/source_features_20261206_162539_509385/cv_report.json
+url_raw,0.6626017398833618,395,14543,20261206,42,outputs/source_features_20261206_162539_509385/cv_report.json
+url_coverage,0.66387734015346755,395,14543,20261206,42,outputs/source_features_20261206_162539_509385/cv_report.json
+source_intent,0.66358882257068308,395,14543,20261206,42,outputs/source_features_20261206_162539_509385/cv_report.json

@@ -1,0 +1,8 @@
+candidate,control,delta,low,high,bootstrap_draws,bootstrap_seed,queries,source,json_pointer
+url_coverage,baseline_395,0.0015613336089894208,0.00097613810082869531,0.0022228413315545353,2000,42,14543,outputs/source_features_20261206_162539_509385/cv_report.json,/comparisons/url_coverage/baseline_395
+url_coverage,baseline_539,0.0011330144542050888,0.00051326074312457086,0.0017948291824571869,2000,42,14543,outputs/source_features_20261206_162539_509385/cv_report.json,/comparisons/url_coverage/baseline_539
+url_coverage,url_raw,0.0012756002701056891,0.00066390419363065642,0.0018786676477370512,2000,42,14543,outputs/source_features_20261206_162539_509385/cv_report.json,/comparisons/url_coverage/url_raw
+source_intent,baseline_395,0.0012728160262048785,0.00062207610136056995,0.0019191290118443023,2000,42,14543,outputs/source_features_20261206_162539_509385/cv_report.json,/comparisons/source_intent/baseline_395
+source_intent,baseline_539,0.00084449687142054632,0.00017510483955765729,0.0015188222413250957,2000,42,14543,outputs/source_features_20261206_162539_509385/cv_report.json,/comparisons/source_intent/baseline_539
+source_intent,url_raw,0.00098708268732114663,0.00035418689424254626,0.0016381322395014094,2000,42,14543,outputs/source_features_20261206_162539_509385/cv_report.json,/comparisons/source_intent/url_raw
+source_intent,url_coverage,-0.00028851758278454237,-0.00071573830924186394,0.00013534239971547878,2000,42,14543,outputs/source_features_20261206_162539_509385/cv_report.json,/comparisons/source_intent/url_coverage

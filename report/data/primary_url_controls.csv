@@ -1,0 +1,5 @@
+method,ndcg_at_10,trees,source,json_pointer
+BGE + CatBoost,0.66360516029566252,395,outputs/bge_hybrid.training.json,/validation_ndcg_at_10
+Raw URL,0.66409831093742722,462,outputs/source_features_20261206_162539_509385/url_raw.training.json,/validation_ndcg_at_10
+Normalized URL,0.66516298035296562,514,outputs/source_features_20261206_162539_509385/url_coverage.training.json,/validation_ndcg_at_10
+Navigation extras,0.66570849696806589,455,outputs/source_features_20261206_162539_509385/source_intent.training.json,/validation_ndcg_at_10

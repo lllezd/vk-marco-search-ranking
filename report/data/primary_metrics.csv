@@ -1,0 +1,8 @@
+method,ndcg_at_10,catboost_trees,features,queries,pairs,split_seed,protocol,source,json_pointer
+BM25F,0.59377048126686405,,0,2908,92549,42,main_holdout_20_percent,outputs/baseline_submission.metrics.json,/validation_ndcg_at_10
+"CatBoost, 24",0.59971610356451466,132,24,2908,92549,42,main_holdout_20_percent,outputs/ranker.training.json,/validation_ndcg_at_10
+Ru cross-encoder,0.61595208946568514,,1,2908,92549,42,main_holdout_20_percent,outputs/neural.metrics.json,/CrossEncoder
+Ru + CatBoost,0.62403988965463697,566,25,2908,92549,42,main_holdout_20_percent,outputs/hybrid.training.json,/validation_ndcg_at_10
+BGE,0.65954490003124167,,1,2908,92549,42,main_holdout_20_percent,outputs/bge.metrics.json,/CrossEncoder
+BGE + CatBoost,0.66360516029566252,395,25,2908,92549,42,main_holdout_20_percent,outputs/bge_hybrid.training.json,/validation_ndcg_at_10
+BGE + CatBoost + URL,0.66516298035296562,514,26,2908,92549,42,main_holdout_20_percent,outputs/source_features_20261206_162539_509385/url_coverage.training.json,/validation_ndcg_at_10

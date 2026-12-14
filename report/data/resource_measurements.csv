@@ -1,0 +1,5 @@
+stage,elapsed_seconds,inference_pairs_per_second,peak_gpu_allocated_gib,scope,source
+Text preparation + BM25F,1638.7105720000109,,,Full corpus statistics and baseline CSV,outputs/baseline_submission.metrics.json
+Ru cross-encoder,3234.1807915999671,214.45823521026534,0.86399745941162109,517191 pairs remaining after 6385-pair pilot,outputs/neural.metrics.json
+BGE,13050.6218899,42.94360507965478,2.2491817474365234,517191 pairs remaining after 6385-pair pilot,outputs/bge.metrics.json
+Final CatBoost,420.15745209998568,,,Holdout training and refit from caches,outputs/source_features_20261206_162539_509385/url_coverage.training.json

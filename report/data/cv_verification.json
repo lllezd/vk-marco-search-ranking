@@ -1,0 +1,12 @@
+{
+  "saved_means_recomputed_from_oof_scores": true,
+  "same_folds_all_variants": true,
+  "query_grouping_verified": true,
+  "queries": 14543,
+  "pairs": 460030,
+  "numeric_source": [
+    "outputs/source_features_20261206_162539_509385/cv_predictions.npz",
+    "outputs/number_context_20261206_152441_080199/cv_predictions.npz"
+  ],
+  "no_models_trained": true
+}

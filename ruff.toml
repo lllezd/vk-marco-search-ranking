@@ -1,0 +1,11 @@
+target-version = "py312"
+line-length = 100
+extend-exclude = ["data", "models", "outputs", ".venv*"]
+
+[lint]
+select = ["E4", "E7", "E9", "F", "C408"]
+
+[lint.per-file-ignores]
+# These scripts add the project root for direct execution.
+"research/experiments.py" = ["E402"]
+"tests/test_final_pipeline.py" = ["E402"]

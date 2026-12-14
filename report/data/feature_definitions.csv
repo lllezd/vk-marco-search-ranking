@@ -1,0 +1,27 @@
+index,feature,definition,implementation
+1,query_length,Число токенов запроса с повторами,solution.ranking_features
+2,query_unique_terms,Число уникальных токенов запроса,solution.ranking_features
+3,title_length,Число токенов заголовка,solution.ranking_features
+4,body_length,Число токенов основного текста,solution.ranking_features
+5,title_characters,Число символов исходного заголовка,solution.ranking_features
+6,body_characters,Число символов исходного текста,solution.ranking_features
+7,url_characters,Число символов исходного URL,solution.ranking_features
+8,title_phrase,Вся последовательность токенов запроса подряд в заголовке: 0/1,solution.ranking_features
+9,body_phrase,Вся последовательность токенов запроса подряд в тексте: 0/1,solution.ranking_features
+10,title_proximity,1 / минимальный разрыв позиций разных слов запроса в заголовке; иначе 0,solution.ranking_features
+11,body_proximity,1 / минимальный разрыв позиций разных слов запроса в тексте; иначе 0,solution.ranking_features
+12,title_window_density,"Число уникальных слов запроса / длина кратчайшего окна заголовка, содержащего их все; иначе 0",solution.ranking_features
+13,body_window_density,"Число уникальных слов запроса / длина кратчайшего окна текста, содержащего их все; иначе 0",solution.ranking_features
+14,title_first_match,Индекс первого совпадения / число токенов заголовка; 0 также при отсутствии совпадений,solution.ranking_features
+15,body_first_match,Индекс первого совпадения / число токенов текста; 0 также при отсутствии совпадений,solution.ranking_features
+16,bm25f,"BM25F: k1=0.9, b_title=0.5, b_body=0.75, вес заголовка=3",solution.ranking_features
+17,bm25f_equal_fields,Та же BM25F с весом заголовка=1,solution.ranking_features
+18,bm25f_body_only,Та же BM25F с весом заголовка=0,solution.ranking_features
+19,title_coverage,"Доля уникальных слов запроса, встречающихся в заголовке",solution.ranking_features
+20,title_idf_coverage,Сумма IDF совпавших слов заголовка / сумма IDF всех уникальных слов запроса,solution.ranking_features
+21,title_log_tf_idf,Сумма IDF(t)*ln(1+TF_title(t)) по уникальным словам запроса,solution.ranking_features
+22,body_coverage,"Доля уникальных слов запроса, встречающихся в тексте",solution.ranking_features
+23,body_idf_coverage,Сумма IDF совпавших слов текста / сумма IDF всех уникальных слов запроса,solution.ranking_features
+24,body_log_tf_idf,Сумма IDF(t)*ln(1+TF_body(t)) по уникальным словам запроса,solution.ranking_features
+25,cross_encoder,"Один логит фиксированной BGE на паре сырой запрос, заголовок и выбранный пассаж; без sigmoid",neural.score_pairs
+26,url_query_coverage,IDF-взвешенная доля уникальных слов запроса в нормализованных host и path URL,url_features.prepare_url_features

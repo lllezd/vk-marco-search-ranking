@@ -1,0 +1,15 @@
+{
+  "method": "BGE + 24 text features + url_query_coverage + CatBoost YetiRank",
+  "features": 26,
+  "trees": 514,
+  "model_file": "artifacts/ranker.cbm",
+  "model_sha256": "8f59c89620259a6db2cc16fa2b295649bdc2e9f72687e61d59a4627495b79173",
+  "cache_dir": "outputs/cache",
+  "bge_model_dir": "models/bge-reranker-v2-m3",
+  "bge_repo": "BAAI/bge-reranker-v2-m3",
+  "bge_revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+  "max_length": 512,
+  "passage_words": 200,
+  "batch_size": 8,
+  "submitted_sha256": "53f275d9ba9edb337b833e32f30298803ef9ece519b0f19d9645e1be82414fb3"
+}
